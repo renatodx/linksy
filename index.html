@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linksy | Gerador de QR code</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong class="logo">Linksy</strong>
+    <nav>
+      <a href="#gerador">Gerador</a>
+      <a href="#sobre">Como usar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="gerador">
+      <div>
+        <h1>Boas-vindas ao Linksy</h1>
+        <p>Transforme seus links em QR Codes de forma rápida, simples e prática. Com o Linksy, basta inserir o endereço desejado e
+             gerar seu código em poucos segundos. Sem complicação, sem enrolação. muito mais acessível!.</p>
+        <form id="formulario" novalidate>
+          <label for="link">Seu link</label>
+          <input id="link" type="url" placeholder="https://exemplo.com" aria-describedby="erro">
+          <p id="erro" role="alert"></p>
+          <button type="submit">Gerar QR code</button>
+        </form>
+      </div>
+      <div id="resultado" aria-live="polite">Seu QR code aparece aqui.</div>
+    </section>
+
+    <section id="sobre">
+      <h2>Como usar</h2>
+      <p>Como usar o Linksy para gerar QR codes</p>
+        1. Insira o link: Digite ou cole o endereço do site que deseja transformar em QR Code no campo indicado.
+        <p>2. Gere o QR Code: Clique no botão Gerar QR Code.</p>
+        <p>3. Pronto! Seu QR Code será gerado automaticamente na tela.</p>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Linksy- seu gerador de QR codes/ Projeto de Web Coding desenvolvido por Renato Ferreira Gomes - 04214034</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
