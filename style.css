@@ -90,6 +90,9 @@ header :focus-visible {
 
 .logo {
   font-size: 1.5rem;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
 }
 
 nav {
