@@ -94,7 +94,6 @@ header :focus-visible {
   color: white;
   cursor: pointer;
 }
-
 nav {
   display: flex;
   align-items: center;
