@@ -94,6 +94,11 @@ header :focus-visible {
   color: white;
   cursor: pointer;
 }
+.logo:visited,
+.logo:hover,
+.logo:active {
+  color: white;
+}
 nav {
   display: flex;
   align-items: center;
