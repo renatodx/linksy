@@ -35,3 +35,5 @@ formulario.addEventListener('submit', (evento) => {
 });
 
 console.assert(validar('abc') && !validar('https://unama.br'), 'validar() falhou');
+
+
